@@ -1,6 +1,6 @@
-**Step 1:** Create a folder named "client_wsdl_files"
+**Step 1:** Create a folder named "client_wsdl_files" (Generating Stubs)
 
-**Step 2:** In Commandprompt ,provide the following commands (wsimport is a part of Java SE,no external jar required)
+**Step 2:** In Commandprompt ,provide the following commands (wsimport is a part of Java SE,no external jar required) (Generating Stubs)
 
 |Requirement|Wsdl Syntax|
 |--|--|
