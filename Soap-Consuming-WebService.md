@@ -7,11 +7,9 @@
 |Generate Class files only|wsimport _REMOTE_WSDL_URL_|
 |Generate Java files and Class files (Preferred) | wsimport -keep -s  _JAVA_CHECKOUT_DIRECTORY_NAME_     _REMOTE_WSDL_URL_ 
 
-Ex: 
-
-wsimport http://www.dneonline.com/calculator.asmx?wsdl
-
-wsimport -keep -s src http://www.dneonline.com/calculator.asmx?wsdl
+          Ex:
+          wsimport http://www.dneonline.com/calculator.asmx?wsdl
+          wsimport -keep -s src http://www.dneonline.com/calculator.asmx?wsdl
 
 **Step 3:** 
 
